@@ -1,0 +1,18 @@
+[
+ {
+  "name": "1-cover.jpg",
+  "query": "?shot=cover"
+ },
+ {
+  "name": "2-kitchen.jpg",
+  "query": "?shot=kitchen"
+ },
+ {
+  "name": "3-title.jpg",
+  "query": "?shot=title"
+ },
+ {
+  "name": "4-escaped.jpg",
+  "query": "?shot=escaped"
+ }
+]
