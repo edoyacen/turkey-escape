@@ -25,7 +25,7 @@ function frame(now) {
     const screenX = TURKEY_X + obstacle.at - state.distance;
     if (screenX > -220 && screenX < W + 220) drawHazard(ctx, obstacle, screenX, state.stride);
   }
-  const farmerX = TURKEY_X - 268 - (1 - state.farmerAlert) * 70;
+  const farmerX = TURKEY_X - 196 - (1 - state.farmerAlert) * 50;
   drawFarmer(ctx, farmerX, GROUND_Y, state.stride, state.farmerAlert);
   drawTurkey(ctx, TURKEY_X, GROUND_Y - state.jumpY, state.duck, state.stride);
   if (state.flash > 0) {

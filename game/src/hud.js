@@ -33,6 +33,9 @@ export function drawHud(ctx, state) {
   ctx.fillStyle = state.farmerAlert > 0.7 ? AUTUMN.danger : AUTUMN.hay;
   ctx.font = '700 18px system-ui, sans-serif';
   ctx.fillText(state.farmerAlert > 0.7 ? 'FARMER SPOTTED YOU!' : 'FARMER IS SEARCHING', W - 30, 24);
+  ctx.font = '800 20px system-ui, sans-serif';
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText('ORIGINAL ART · 3 STAGES · DUCK & JUMP · FARMER CHASES · RESTART', W / 2, 86);
 
   ctx.restore();
 }
